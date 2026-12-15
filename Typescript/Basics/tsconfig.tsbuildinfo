@@ -1,0 +1,1 @@
+{"version":"7.0.2","root":["./src/abstract-classes.ts","./src/arrays.ts","./src/index.ts","./src/interfaces-with-classes.ts","./src/types.ts"],"packageJsons":["../package.json"]}

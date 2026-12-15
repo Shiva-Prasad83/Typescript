@@ -1,0 +1,1 @@
+{"version":"7.0.2","root":["./src/assertions_and_guards.ts","./src/basics.ts","./src/classes.ts","./src/functions.ts","./src/generics.ts","./src/interfaces.ts","./src/types.ts"],"packageJsons":["./package.json"]}
