@@ -4,6 +4,7 @@ const cors = require('cors')
 const app = express()
 const bcrypt = require('bcrypt')
 const User = require('./models/user.model')
+require('dotenv').config()
 const { z } = require('zod')
 app.use(express.json())
 app.use(cors({
@@ -78,7 +79,7 @@ app.listen(3000, () => {
 })
 
 mongoose
-    .connect("mongodb+srv://shivaprasadch83_db_user:BzY906Je1Hftw6yJ@cluster0.ctgkyva.mongodb.net/zod")
+    .connect(process.env.MONGODB_URI)
     .then(() => {
         console.log('Connected to DB')
     })
